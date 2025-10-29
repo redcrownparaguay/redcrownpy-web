@@ -1,0 +1,406 @@
+/* PALETA DE COLORES REDCROWNPY */
+:root {
+    --color-red: #C00000; /* Rojo principal de la corona */
+    --color-black: #222222; /* Negro para texto y fondo oscuro */
+    --color-white: #FFFFFF;
+    --color-light-gray: #f4f4f4; /* Fondo claro */
+
+    /* Colores del Catálogo para identificación */
+    --color-green: #38761D; /* Hierbas e Infusiones (Verde) */
+    --color-spice-red: #CC0000; /* Especias y Condimentos (Rojo) */
+    --color-blue: #6D9EEB; /* Repostería (Celeste) */
+    --color-whatsapp: #25D366; /* Verde de WhatsApp */
+
+    /* Fuente Principal (Estilo uniforme, grueso y moderno) */
+    --font-primary: 'Montserrat', sans-serif; 
+}
+
+/* 1. ESTILOS BASE Y TIPOGRAFÍA */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-light-gray);
+    color: var(--color-black);
+    line-height: 1.6;
+    font-family: var(--font-primary); 
+    font-weight: 400; 
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-primary);
+    letter-spacing: 0.5px;
+    font-weight: 700; 
+}
+
+
+/* 2. ENCABEZADO Y NAVEGACIÓN */
+header {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Contenedor del Título y el nuevo Logo del Header */
+.logo {
+    display: flex; /* Hacemos este contenedor flexible */
+    align-items: center;
+    gap: 10px; /* Pequeño espacio entre el texto y el logo */
+}
+
+.logo h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    font-weight: 900; 
+    white-space: nowrap; /* Asegura que no se rompa el texto */
+}
+
+.logo .crown {
+    color: var(--color-red); 
+}
+
+/* Estilo para la imagen del Logo del Header (TERCER LOGO) */
+.header-logo-img {
+    height: 30px; /* Altura controlada para que se vea bien en la barra */
+    width: auto;
+    margin-top: 3px; /* Pequeño ajuste vertical si es necesario */
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--color-white);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+    font-weight: 700; 
+    text-transform: uppercase; 
+}
+
+nav ul li a:hover {
+    background-color: var(--color-red);
+}
+
+/* 3. SECCIÓN HERO / HISTORIA (AJUSTES) */
+.hero {
+    background-color: var(--color-white);
+    padding: 60px 5%;
+    text-align: center;
+    border-bottom: 3px solid var(--color-red);
+}
+
+/* Estilo para el contenedor del Logo Principal */
+.main-logo {
+    margin-bottom: 30px;
+}
+
+/* Estilo para la imagen del logo principal */
+.main-logo img { 
+    max-width: 250px; /* Tamaño máximo del logo */
+    height: auto; 
+}
+
+.hero h2 {
+    color: var(--color-red);
+    margin-bottom: 20px;
+    font-size: 36px; 
+    text-transform: uppercase;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: 0 auto 15px;
+    font-size: 17px;
+}
+
+.hero .slogan {
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--color-black);
+    margin-top: 20px;
+}
+
+/* ESTILOS PARA LOGO SECUNDARIO Y MISIÓN/VISIÓN */
+.mision-vision-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.mision-vision {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 75%;
+    max-width: 1000px;
+    text-align: left;
+}
+
+.mision-item {
+    width: 48%;
+    padding: 20px;
+    border-left: 3px solid var(--color-red);
+}
+
+.mision-item h4 {
+    color: var(--color-black);
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* Estilos para el Logo Secundario */
+.secondary-logo {
+    width: 25%;
+    text-align: right;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+
+.secondary-logo img {
+    max-width: 150px;
+    height: auto;
+}
+
+/* FIN ESTILOS DE MISIÓN Y VISIÓN CON LOGO SECUNDARIO */
+
+
+/* 4. ESTILOS DEL CATÁLOGO (ACTUALIZADOS) */
+.catalogo-section {
+    padding: 40px 5%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    color: var(--color-black);
+    margin-bottom: 30px;
+    font-weight: 900; 
+    text-transform: uppercase;
+}
+
+.category-title {
+    color: var(--color-white);
+    padding: 10px;
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 28px; 
+    border-radius: 5px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* Aplicación de colores según la clasificación */
+.green-bg { background-color: var(--color-green); }
+.red-bg { background-color: var(--color-spice-red); }
+.blue-bg { background-color: var(--color-blue); }
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Estilo de la Tarjeta de Producto (Producto Item) */
+.producto-item {
+    background-color: var(--color-white);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.producto-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.producto-item img {
+    max-width: 100%;
+    height: auto;
+    max-height: 200px; 
+    object-fit: contain; 
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid var(--color-light-gray);
+}
+
+.producto-item h4 {
+    color: var(--color-black);
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: 900; 
+    text-transform: uppercase;
+}
+
+/* NUEVOS ESTILOS PARA PRESENTACIONES Y GRAMAJES */
+.producto-item .presentaciones {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--color-black);
+    margin: 5px 0;
+}
+
+.producto-item .gramajes {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--color-red);
+    margin: 5px 0;
+}
+
+
+/* 5. SECCIÓN CONTACTO / FOOTER */
+.contacto-footer {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 40px 5%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+    margin-top: 50px;
+}
+
+.contacto-info, .valores {
+    width: 45%;
+    min-width: 300px;
+    margin-bottom: 20px;
+}
+
+.contacto-footer h4 {
+    color: var(--color-red);
+    margin-bottom: 15px;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+.contacto-footer p {
+    margin-bottom: 10px;
+}
+
+.contacto-footer ul {
+    list-style: none;
+}
+
+.contacto-footer ul li {
+    margin-bottom: 8px;
+}
+
+.whatsapp-btn-footer {
+    display: inline-block;
+    background-color: var(--color-whatsapp); 
+    color: var(--color-white);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    margin-top: 10px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.whatsapp-btn-footer:hover {
+    background-color: #128C7E;
+}
+
+/* 6. BOTÓN FLOTANTE DE WHATSAPP */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: var(--color-whatsapp);
+    color: #FFF;
+    border-radius: 50%; 
+    text-align: center;
+    font-size: 30px;
+    line-height: 60px; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    transition: transform 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* 7. RESPONSIVE BÁSICO */
+@media (max-width: 1000px) {
+    /* En pantallas pequeñas, la Misión/Visión y el logo secundario se apilan */
+    .mision-vision-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .mision-vision {
+        width: 100%;
+        max-width: 600px;
+        flex-direction: column;
+        gap: 0;
+    }
+    .mision-item {
+        width: 100%;
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+    .secondary-logo {
+        width: 100%;
+        text-align: center;
+        padding-top: 30px;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .logo {
+        margin-bottom: 10px; /* Separación si se apila */
+        justify-content: center;
+    }
+    nav ul {
+        margin-top: 10px;
+        justify-content: center;
+    }
+    nav ul li a {
+        padding: 8px 10px;
+    }
+    .contacto-info, .valores {
+        width: 100%;
+        text-align: center;
+    }
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 24px;
+        line-height: 50px;
+    }
+    .contacto-info .whatsapp-btn-footer {
+        width: 80%; 
+        max-width: 250px;
+    }
+}
